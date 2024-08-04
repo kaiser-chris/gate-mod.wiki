@@ -1,1 +1,1 @@
-Welcome to the gate-mod wiki!
+See [Contribution Notes](https://github.com/kaiser-chris/gate-mod/wiki/Contribution-Notes)
