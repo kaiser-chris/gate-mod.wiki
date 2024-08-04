@@ -1,10 +1,14 @@
-# Development Notes
+# Documentation
 
 ## Content List
 
-Please execute [update-content.sh](./script/update-content.sh) to update the content list in this file.
+The content list in the [README.md](https://github.com/kaiser-chris/gate-mod/blob/master/README.md)
+
+Please execute [update-content.sh](https://github.com/kaiser-chris/gate-mod/blob/master/script/update-content.sh) to update the content list in this file.
 
 DO NOT EDIT THAT LIST BY HAND!
+
+# Development
 
 ## Images
 
