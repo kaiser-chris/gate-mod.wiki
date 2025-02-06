@@ -1,0 +1,1 @@
+Want to **Contribute** to **Manaflow** by writing lore or to get into modding directly? Here you can find the [Contribution Guide](https://github.com/kaiser-chris/gate-mod/wiki/Contribution-Notes)
