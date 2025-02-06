@@ -7,6 +7,3 @@ TBD
 
 # Mechanics
 TBD
-
-# Contributions
-See [Contribution Notes](https://github.com/kaiser-chris/gate-mod/wiki/Contribution-Notes)
