@@ -1,3 +1,8 @@
+# Overview
+* **Cultures:** Primarily Dwarven with South German and Alemanic cultures mixed in
+* **Politics:** Industrialist King
+* **Economy:** Laissez Faire
+
 # Min Raetia: The Stratified Stronghold
 Nestled deep within the rugged and majestic Alps, Min Raetia stands as a testament to dwarven ingenuity and resilience. A nation defined by its unique blend of staunch conservatism and financial liberalism, Min Raetia thrives as a powerhouse of industry, trade, and tradition. Its towering halls and labyrinthine tunnels echo not only with the sound of hammers and machinery but also with the heated debates of guildmasters and clan elders.
 
