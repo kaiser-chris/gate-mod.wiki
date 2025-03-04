@@ -37,7 +37,9 @@ DO NOT EDIT THAT LIST BY HAND!
 ## Images
 
 Victoria 3 uses DDS files for icons and general gfx images.
-When changing or creating a DDS file you will need to save it as **B8G8R8A8 (Linear, A8R8G8B8)**.
+When changing or creating a DDS file you will need to save it in one of the following formats:
+ - **B8G8R8A8 (Linear, A8R8G8B8)** (Uncompressed)
+ - **BC7 (sRGB, DX 11+)** (Compressed, Size needs to be dividable by 4)
 
 ## Videos
 
